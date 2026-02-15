@@ -1,0 +1,12 @@
+{
+  "name": "@holoscript/robotics-plugin",
+  "version": "1.0.0",
+  "description": "ROS2 and Gazebo integration for HoloScript - VR robot programming and digital twins",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": ["holoscript", "plugin", "robotics", "ros2", "gazebo", "urdf", "vr", "digital-twin"],
+  "author": "HoloScript Contributors",
+  "license": "MIT",
+  "peerDependencies": { "holoscript": "^3.1.0" },
+  "python": { "requirements": ["roslibpy>=1.6.0", "# ROS2 system dependencies"] }
+}
