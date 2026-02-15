@@ -12,9 +12,10 @@
  */
 
 // Compile-time: USD/URDF codegen (from holoscript-compiler)
-export { USDCodegen } from './usd-codegen';
+export { USDCodeGen } from './usd-codegen';
 export { Lexer, Token, TokenType } from './lexer';
-export { Parser, ASTNode } from './parser';
+export { Parser } from './parser';
+export * from './ast';
 
 // Runtime: ROS2/Gazebo integration
 export interface ROS2Config {

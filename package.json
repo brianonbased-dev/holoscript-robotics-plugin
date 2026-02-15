@@ -1,12 +1,60 @@
 {
   "name": "@holoscript/robotics-plugin",
   "version": "1.0.0",
-  "description": "ROS2 and Gazebo integration for HoloScript - VR robot programming and digital twins",
+  "description": "HoloScript plugin for robotics: compile-time USD/URDF codegen + runtime ROS2/Gazebo integration. VR robot programming and digital twins.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "keywords": ["holoscript", "plugin", "robotics", "ros2", "gazebo", "urdf", "vr", "digital-twin"],
+  "files": [
+    "dist",
+    "python",
+    "examples",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "holoscript",
+    "plugin",
+    "robotics",
+    "ros2",
+    "gazebo",
+    "urdf",
+    "usd",
+    "vr",
+    "digital-twin",
+    "isaac-sim",
+    "webots",
+    "mujoco"
+  ],
   "author": "HoloScript Contributors",
   "license": "MIT",
-  "peerDependencies": { "holoscript": "^3.1.0" },
-  "python": { "requirements": ["roslibpy>=1.6.0", "# ROS2 system dependencies"] }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/holoscript/holoscript-robotics-plugin.git"
+  },
+  "homepage": "https://github.com/holoscript/holoscript-robotics-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/holoscript/holoscript-robotics-plugin/issues"
+  },
+  "peerDependencies": {
+    "holoscript": "^3.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  },
+  "python": {
+    "requirements": [
+      "roslibpy>=1.6.0"
+    ],
+    "systemDependencies": [
+      "# ROS2 Humble or later (optional, for local ROS2 nodes)",
+      "# rosbridge-server (for WebSocket bridge)"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }

@@ -75,7 +75,7 @@ export class Parser {
     this.expect(TokenType.RBRACE);
 
     return {
-      type: 'Composition',
+      type: 'composition',
       name,
       objects,
       line: startToken.line,
@@ -108,7 +108,7 @@ export class Parser {
     this.expect(TokenType.RBRACE);
 
     return {
-      type: 'Object',
+      type: 'object',
       name,
       traits,
       properties,
